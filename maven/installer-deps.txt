@@ -1,0 +1,3 @@
+com/aliucord/binary-resources/2.0.0/binary-resources-2.0.0.module
+com/aliucord/binary-resources/2.0.0/binary-resources-2.0.0.pom
+com/aliucord/binary-resources/2.0.0/binary-resources-2.0.0.aar

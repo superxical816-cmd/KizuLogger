@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.aliucord",
+    "module": "binary-resources",
+    "version": "2.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.0.0-android"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "binary-resources-2.0.0.aar",
+          "url": "binary-resources-2.0.0.aar",
+          "size": 65615,
+          "sha512": "81847270d71ee2077dda131cbb87a45933b1caaaf44252dc3ab62e438ea7f0e621ce9c0b7e5d8dd3f6c40d3e6a7a9493a976930bf5d4b39468ddf6cc4d21fc1f",
+          "sha256": "9c7f8855548fc0e27e298978b0c13bb0d8841409483003ad975abeb36ee22407",
+          "sha1": "f41d6bce03f40e273cc275875b6bd2defb34b5bc",
+          "md5": "f96ad962877a49051c286364e738b3a9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.collection",
+          "module": "collection",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "33.0.0-android"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "binary-resources-2.0.0.aar",
+          "url": "binary-resources-2.0.0.aar",
+          "size": 65615,
+          "sha512": "81847270d71ee2077dda131cbb87a45933b1caaaf44252dc3ab62e438ea7f0e621ce9c0b7e5d8dd3f6c40d3e6a7a9493a976930bf5d4b39468ddf6cc4d21fc1f",
+          "sha256": "9c7f8855548fc0e27e298978b0c13bb0d8841409483003ad975abeb36ee22407",
+          "sha1": "f41d6bce03f40e273cc275875b6bd2defb34b5bc",
+          "md5": "f96ad962877a49051c286364e738b3a9"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "binary-resources-2.0.0-sources.jar",
+          "url": "binary-resources-2.0.0-sources.jar",
+          "size": 54762,
+          "sha512": "d2f84367e250e9f1110ba547ea0bed1b861b8bffcc8ab2adea0355bf936b76249cb8257e7d7e0bbf5e4fa5ac001b56725da6560efd765e3a28766d3a06d1bc51",
+          "sha256": "5dc62fc357884e5293bc87b59a8e052c5fb2659731680001f34b5241ca72808b",
+          "sha1": "71da118dca4f16e85c85c481fa68e3730c941230",
+          "md5": "cda28a7477502624d587042ba2e6e530"
+        }
+      ]
+    }
+  ]
+}
