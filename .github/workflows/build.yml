@@ -162,7 +162,7 @@ jobs:
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
-          ref: main
+          ref: next
           fetch-depth: 0
       - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5
         with:
@@ -173,7 +173,7 @@ jobs:
         with:
           packages: platform-tools
       - name: Build
-        working-directory: installer
+        working-directory: android/installer
         run: |
           chmod +x gradlew
           if [ -n "$SIGNING_STORE_BASE64" ]; then
@@ -186,7 +186,7 @@ jobs:
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: classic-installer
-          path: installer/app/build/outputs/apk/release/*.apk
+          path: android/installer/app/build/outputs/apk/release/*.apk
       - name: Export the dependencies only Aliucord's maven has
         # Some of the installer's libraries (axml, binary-resources, the libsu fork) are only on Aliucord's maven, which
         # has been down since 2026-11: this build only found them in the Gradle cache. Everything in that cache that
